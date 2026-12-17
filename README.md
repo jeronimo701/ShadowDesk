@@ -1,8 +1,14 @@
+![Стол Тени](docs/banner.svg)
+
 # Стол Тени
 
-**Сохранить сейчас, найти потом.** «Стол Тени» объединяет входящие заметки и локальный поиск по смыслу на Android.
+[**Скачать последнюю версию**](https://github.com/jeronimo701/ShadowDesk/releases/latest) · [Все выпуски](https://github.com/jeronimo701/ShadowDesk/releases)
 
-[Скачать APK](https://github.com/jeronimo701/ShadowDesk/releases/latest)
+[![Добавить в Obtainium](docs/add-to-obtainium.svg)](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fadd%2Fhttps%3A%2F%2Fgithub.com%2Fjeronimo701%2FShadowDesk)
+
+Для автоматических обновлений установите [Obtainium](https://github.com/ImranR98/Obtainium/releases/latest), затем нажмите кнопку выше и подтвердите добавление приложения.
+
+**Сохранить сейчас, найти потом.** «Стол Тени» объединяет входящие заметки и локальный поиск по смыслу на Android.
 
 ## Что умеет
 
